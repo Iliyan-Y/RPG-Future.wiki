@@ -8,3 +8,12 @@ The server need to know the position of the player in order to be in sync with o
 
 
 The server need a real time connection with the players 
+
+-- Multy Player --
+
+player moves and receive live time update in X radios for other players 
+1 player send current position 
+2 server update current player position 
+3 server send X radios positions of other players 
+4 player engine update othe player positions and own position 
+
