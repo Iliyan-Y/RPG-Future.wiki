@@ -1,3 +1,4 @@
+## Single player 
 The server need to know the position of the player in order to be in sync with other players
 
 0. on login -> db position -> server state -> player  
@@ -9,7 +10,7 @@ The server need to know the position of the player in order to be in sync with o
 
 The server need a real time connection with the players 
 
--- Multy Player --
+## -- Multy Player --
 
 player moves and receive live time update in X radios for other players 
 1 player send current position 
